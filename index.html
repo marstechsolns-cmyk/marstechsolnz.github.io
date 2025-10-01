@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Mobile App & Website Developer Uganda | iOS & Android Development</title>
+    <meta name="description" content="Expert mobile app and website developer in Uganda. Building native iOS & Android apps and responsive websites. Fast turnaround, clean code, and ongoing support. Contact +256 726 008 395">
+    <meta name="keywords" content="mobile app developer Uganda, website developer Uganda, iOS developer, Android developer, web development Uganda, app development Uganda, full stack developer">
+    <meta name="author" content="Mobile & Web Developer">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="Professional Mobile App & Website Developer Uganda">
+    <meta property="og:description" content="Expert mobile app and website developer. Building native iOS & Android apps and responsive websites with fast turnaround.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://yourwebsite.com/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Professional Mobile App & Website Developer Uganda">
+    <meta name="twitter:description" content="Expert mobile app and website developer. Building native iOS & Android apps and responsive websites.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourwebsite.com">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Mobile & Web Development Services",
+      "description": "Professional mobile app and website development services in Uganda",
+      "telephone": "+256726008395",
+      "areaServed": "Uganda",
+      "serviceType": ["Mobile App Development", "Website Development", "iOS Development", "Android Development", "Full Stack Development"],
+      "priceRange": "$",
+      "url": "https://yourwebsite.com"
+    }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .flyer {
+            background: white;
+            width: 100%;
+            max-width: 800px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+            animation: drift 20s linear infinite;
+        }
+        
+        @keyframes drift {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(30px, 30px);
+            }
+        }
+        
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 1.4em;
+            opacity: 0.95;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .content {
+            padding: 50px 40px;
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .service-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 30px;
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+        
+        .service-card h3 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .icon {
+            font-size: 2em;
+        }
+        
+        .service-card p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .features {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .features h3 {
+            color: #333;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .features ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .features li {
+            color: #555;
+            padding-left: 30px;
+            position: relative;
+            line-height: 1.6;
+        }
+        
+        .features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+        
+        .cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .cta h3 {
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+        
+        .cta p {
+            font-size: 1.2em;
+            margin-bottom: 25px;
+            opacity: 0.95;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            font-size: 1.1em;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .whatsapp-bubble {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            text-decoration: none;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.6);
+            }
+            100% {
+                box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            }
+        }
+        
+        .whatsapp-bubble:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.6);
+        }
+        
+        .whatsapp-text {
+            position: fixed;
+            bottom: 35px;
+            right: 100px;
+            background: white;
+            color: #333;
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            z-index: 999;
+        }
+        
+        .whatsapp-bubble:hover + .whatsapp-text {
+            opacity: 1;
+        }
+        
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .services {
+                grid-template-columns: 1fr;
+            }
+            
+            .features ul {
+                grid-template-columns: 1fr;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .whatsapp-text {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="flyer">
+        <div class="header">
+            <h1>Full-Stack Developer</h1>
+            <p>Mobile Apps & Websites Built Right</p>
+        </div>
+        
+        <main class="content">
+            <section class="services" aria-label="Development Services">
+                <article class="service-card">
+                    <h2><span class="icon" aria-hidden="true">📱</span> Mobile Apps</h2>
+                    <p>Native iOS and Android applications designed for performance and user experience. From concept to launch, I build apps that users love.</p>
+                </article>
+                
+                <article class="service-card">
+                    <h2><span class="icon" aria-hidden="true">🌐</span> Websites</h2>
+                    <p>Responsive, modern websites that work flawlessly across all devices. Fast, secure, and optimized for search engines.</p>
+                </article>
+            </section>
+            
+            <section class="features" aria-label="Service Features">
+                <h2>What You Get</h2>
+                <ul>
+                    <li>Clean, maintainable code</li>
+                    <li>Modern design principles</li>
+                    <li>Cross-platform compatibility</li>
+                    <li>Scalable architecture</li>
+                    <li>Ongoing support & maintenance</li>
+                    <li>SEO optimization</li>
+                    <li>Fast turnaround times</li>
+                    <li>Transparent communication</li>
+                </ul>
+            </section>
+            
+            <section class="cta" aria-label="Contact Information">
+                <h2>Let's Build Something Amazing</h2>
+                <p>Ready to turn your idea into reality?</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span aria-hidden="true">📞</span>
+                        <a href="tel:+256726008395" style="color: white; text-decoration: none;">+256 726 008 395</a>
+                    </div>
+                </div>
+            </section>
+            
+            <a href="https://wa.me/256726008395" class="whatsapp-bubble" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+                <svg viewBox="0 0 32 32" width="32" height="32">
+                    <path fill="white" d="M16 0C7.164 0 0 7.163 0 16c0 2.816.736 5.464 2.024 7.76L0 32l8.4-2.4C10.656 30.816 13.248 32 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.36c-2.528 0-4.896-.88-6.736-2.352l-.48-.352-5.12 1.464 1.36-4.96-.4-.512C2.864 20.8 1.92 18.48 1.92 16 1.92 8.24 8.24 1.92 16 1.92S30.08 8.24 30.08 16 23.76 29.36 16 29.36zm7.36-10.08c-.4-.2-2.4-1.184-2.768-1.32-.368-.136-.64-.2-.912.2-.272.4-1.056 1.32-1.296 1.584-.24.272-.48.304-.88.104-.4-.2-1.68-.624-3.2-1.984-1.184-1.056-1.984-2.368-2.216-2.768-.24-.4-.024-.616.176-.816.176-.184.4-.48.6-.72.2-.24.272-.4.408-.664.136-.272.064-.496-.032-.696-.104-.2-.912-2.2-1.248-3.008-.336-.784-.672-.672-.912-.688-.24-.016-.512-.016-.784-.016s-.72.104-1.096.496c-.376.4-1.44 1.408-1.44 3.44s1.472 3.992 1.68 4.264c.208.272 2.912 4.448 7.056 6.24.984.424 1.76.68 2.36.872.992.312 1.896.272 2.608.168.8-.12 2.4-.984 2.736-1.936.336-.952.336-1.768.24-1.936-.104-.168-.376-.272-.776-.472z"/>
+                </svg>
+            </a>
+            <div class="whatsapp-text">Chat on WhatsApp</div>
+        </main>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
